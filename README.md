@@ -134,3 +134,7 @@ The app has been run in the iOS simulator (iPhone 17e, iOS 27.2), where it liste
 - **A second microphone.** The simulator offers only one, so choosing between microphones, and plugging one in or out while listening, have never been run. The menu itself and listening through the one listed microphone work.
 - **Real music.** It has only heard a quiet room. The warning rules and fixes are covered by unit tests with synthetic tones, not by a band.
 - **Background hum near the quiet floor.** In the simulator, room noise that drifted just above −40 dBFS produced "Boomy around 60 Hz", which was hum and not a mix. A band playing should be far louder than the floor, but this needs checking in the real room.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
